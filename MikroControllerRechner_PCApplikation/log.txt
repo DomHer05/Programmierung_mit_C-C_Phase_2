@@ -1,0 +1,10 @@
+=== Programm gestartet - Verbindung zu COM4 aufgebaut ===
+Gesendet an MC: 5+2
+Empfangen vom MC: 7.00
+Gesendet an MC: 5/0
+Empfangen vom MC: Meldung: Division durch null!
+Gesendet an MC: 54x7
+Empfangen vom MC: Meldung: Fehlerhafter Operator!
+Gesendet an MC: 56*2
+Empfangen vom MC: 112.00
+Programm durch Benutzer beendet

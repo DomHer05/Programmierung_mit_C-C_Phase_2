@@ -1,0 +1,3 @@
+﻿  MikroControllerRechner_PCApplikation.cpp
+C:\Users\domin\source\repos\MikroControllerRechner_PCApplikation\MikroControllerRechner_PCApplikation\MikroControllerRechner_PCApplikation.cpp(118,69): warning C4267: "Argument": Konvertierung von "size_t" nach "DWORD", Datenverlust möglich
+  MikroControllerRechner_PCApplikation.vcxproj -> C:\Users\domin\source\repos\MikroControllerRechner_PCApplikation\x64\Debug\MikroControllerRechner_PCApplikation.exe
